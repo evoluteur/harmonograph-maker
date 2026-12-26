@@ -2,7 +2,7 @@
 
 See musical intervals drawn by pendulums. Pick a ratio, from the octave (1:2) and the fifth (2:3) to the whole tone (8:9), set the phase, detune and damping, and watch the pen draw a harmonograph figure or a Lissajous curve. Listen to the two pendulums as two tones, and save the drawing as an SVG or a PNG. No sign-up and no libraries.
 
-- [Draw a harmonograph](https://evoluteur.github.io/harmonograph/)
+- [Draw a harmonograph](https://evoluteur.github.io/harmonograph-maker/)
 
 ![Harmonograph Maker](harmonograph.png)
 
@@ -25,7 +25,7 @@ Harmonograph: x = e^(−dt) [sin(2π a t + δ) + m sin(2π r t + δ/2)], y = e^(
 
 The pages are plain HTML, CSS and JavaScript, with no dependencies and no build step. Just open `index.html`. The sound is made with the Web Audio API. It is also a small installable web app: add it to your home screen or desktop and it works offline.
 
-- The figures, animation, sound and export are all in [js/harmonograph.js](https://github.com/evoluteur/harmonograph/blob/main/js/harmonograph.js).
+- The figures, animation, sound and export are all in [js/harmonograph.js](https://github.com/evoluteur/harmonograph-maker/blob/main/js/harmonograph.js).
 - Three color themes (dark, light and blue) are shared with my other projects.
 - Your settings are kept in the browser's local storage.
 
